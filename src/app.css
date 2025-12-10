@@ -1,3 +1,8 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Styles globaux supplémentaires */
+body {
+  font-family: system-ui, sans-serif;
+}
